@@ -56,3 +56,7 @@ You can create multiple graphs very easily, for example the following:
     } catch (IOException e) {
         log(e.getMessage());
     }
+
+## See also
+
+* [Usage](https://github.com/Hidendra/metrics.griefcraft.com/wiki/Usage)
