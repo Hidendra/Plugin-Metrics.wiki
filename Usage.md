@@ -15,6 +15,6 @@ As for basic usage, submitting data is extremely simple:
     }
 
 ## See also
-[Admin Portal](https://github.com/Hidendra/metrics.griefcraft.com/wiki/Admin-Portal)
 
-[Custom Graphs](https://github.com/Hidendra/metrics.griefcraft.com/wiki/Custom-Graphs)
+* [Admin Portal](https://github.com/Hidendra/metrics.griefcraft.com/wiki/Admin-Portal)
+* [Custom Graphs](https://github.com/Hidendra/metrics.griefcraft.com/wiki/Custom-Graphs)
