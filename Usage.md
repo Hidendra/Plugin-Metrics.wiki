@@ -15,3 +15,4 @@ As for basic usage, submitting data is extremely simple:
     }
 
 ## See also
+[Custom Graphs](https://github.com/Hidendra/metrics.griefcraft.com/wiki/Custom-Graphs)
