@@ -25,6 +25,7 @@ Here is an example using only the default graph:
 ## Multiple graphs
 
 You can create multiple graphs very easily, for example the following:
+
 (note: the following graph implies a pie graph. At first it would show up as a line graph but can be changed to be a pie graph instead!)
 
     try {
