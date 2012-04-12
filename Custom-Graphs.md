@@ -61,4 +61,4 @@ You can create multiple graphs very easily, for example the following:
 
 ## See also
 
-* [Usage](wiki/Usage)
+* [Usage](Usage)
