@@ -8,4 +8,4 @@ Being fully open source (both the plugin end and backend) was the only option an
 
 Metrics provides the opportunity for you to view useful statistics about your plugin based on server numbers, player numbers, server countries, and what could be most useful, **your own data** -- you can send your own data to Metrics and the backend will graph it for you.
 
-A live example can be seen in action in [LWC](http://metrics.griefcraft.com/plugin/LWC)
+A live example can be seen in action in [LWC](http://mcstats.org/plugin/LWC)
