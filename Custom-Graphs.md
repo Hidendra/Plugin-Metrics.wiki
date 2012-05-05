@@ -1,4 +1,4 @@
-Custom Graphs are one of the more powerful features of Metrics which allows you to submit your own, **custom** data and is automatically tracked and graphed. This allows you to create different kinds of graphs such as Line, Area, Column, and Pie graphs.
+Custom Graphs are one of the more powerful features of Metrics which allows you to submit your own, **custom** data which is automatically tracked and graphed. This allows you to create different kinds of graphs such as Line, Area, Column, and Pie graphs without changing any of your code.
 
 ***
 
