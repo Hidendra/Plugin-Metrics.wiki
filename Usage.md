@@ -1,4 +1,4 @@
-#### Implementing
+### Implementing
 
 Implementing Metrics into your plugin is both quick and easy. There is no plugin to link, only one class. Download one of the classes from the [Bukkit](https://github.com/Hidendra/mcstats.org/tree/master/Bukkit) folder and place it into your plugin; preferably into your own package, so as to not cause conflicts with other plugins.
 
@@ -16,7 +16,7 @@ As for basic usage, submitting data is extremely simple and can be done by addin
         // Failed to submit the stats :-(
     }
 
-#### Plugin not showing up on http://mcstats.org?
+### Plugin not showing up on http://mcstats.org?
 
 Ensure the following:
 
@@ -24,7 +24,7 @@ Ensure the following:
 2. In `config/PluginMetrics/config.yml` ensure `opt-out` is set to **false**
 3. If there is a firewall preventing outbound connections, ensure traffic is allowed to mcstats.org port 80
 
-#### What's next?
+### What's next?
 
 Most authors will want access to the [[Admin Portal]] so they can edit their plugin (mainly just the author field and if you use custom graphs, then settings for those). **Note that this is not required for stat collection** -- it is simply an extra.
 
