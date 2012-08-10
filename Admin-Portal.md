@@ -1,3 +1,3 @@
 Metrics includes an [administrative portal](http://mcstats.org/admin/) that allows you to edit information about your plugin and also graphing settings for your plugin.
 
-Once you register on the website you will need to contact Hidendra to get access to your plugin. The easiest place to do this is in IRC: `irc.esper.net #metrics`
+This also allows you to request plugins to be added to your account once you [[add|Usage]] it to the MCStats backend.
