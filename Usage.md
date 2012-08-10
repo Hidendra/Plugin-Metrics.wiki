@@ -30,9 +30,9 @@ Most authors will want access to the [[Admin Portal]] so they can edit their plu
 
 To obtain access:
 
-1. Join the IRC channel ( irc.esper.net #metrics )
-2. Ask politely. At the moment I (Hidendra) is the only one who can grant access so I am not available 24/7. In your message ensure that you mention one of: Hidendra, metrics, or mcstats so that I get highlighted.
- * Please do not PM/query me as I sometimes get quite a few so I don't read them for a few hours :), whereas channel highlights I do
+1. Register at http://mcstats.org/admin/
+2. [Add your plugin](http://mcstats.org/admin/add-plugin/)
+ * This is a **manual** process and just needs to be checked over by staff (aka Hidendra). Once this is done you'll receive an email if you provided one.
 
 ## See also
 
