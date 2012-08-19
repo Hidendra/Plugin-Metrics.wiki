@@ -1,6 +1,6 @@
 ### Implementing
 
-Implementing Metrics into your plugin is both quick and easy. There is no plugin to link, only one class. Download one of the classes from the [Bukkit](https://github.com/Hidendra/mcstats.org/tree/master/Bukkit) folder and place it into your plugin; preferably into your own package, so as to not cause conflicts with other plugins.
+Implementing Metrics into your plugin is both quick and easy. There is no plugin to link, only one class. Download one of the classes from the [Bukkit](https://github.com/Hidendra/Plugin-Metrics/tree/master/Bukkit) folder and place it into your plugin; preferably into your own package, so as to not cause conflicts with other plugins.
 
 In the folder you will see a Metrics and MetricsLite class. Here are the differences:
 
