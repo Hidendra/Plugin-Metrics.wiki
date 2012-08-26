@@ -1,5 +1,3 @@
-### Implementing
-
 There are two versions of MCStats / Plugin Metrics to choose from that you can add to your plugin:
 
 1. **Metrics**: The fully featured version of the service. It supports custom data and custom graphs and is required if you want to submit your own numerical data.
