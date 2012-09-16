@@ -11,3 +11,7 @@ Just like 1., it is done to keep a uniform look. When someone already familiar w
 ##### 3. Why does the `Version Trends` graph do !?
 
 The question is asked quite a bit. See the [[default graphs]] page for an explanation of what each graph does (including `Version Trends`!)
+
+##### 4. Why can't I see the custom graphs I added?
+
+As of September 16, 2012 new graphs are hidden by default. If you want to show a graph that is hidden you will need to log into the [[admin portal]] and change it in there.
