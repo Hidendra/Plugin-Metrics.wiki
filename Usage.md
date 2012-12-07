@@ -22,7 +22,7 @@ There are two versions of MCStats / Plugin Metrics to choose from that you can a
             <dependency>
                 <groupId>org.mcstats</groupId>
                 <artifactId>metrics</artifactId>
-                <version>1.0-SNAPSHOT</version>
+                <version>R6</version>
                 <scope>compile</scope>
             </dependency>
         </dependencies>
