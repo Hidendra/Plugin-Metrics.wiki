@@ -10,7 +10,7 @@ There are two versions of MCStats / Plugin Metrics to choose from that you can a
         <repositories>
             ...
             <repository>
-                <id>Plugin Metrics</id>
+                <>Plugin Metrics</id>
                 <url>http://repo.mcstats.org/content/repositories/public</url>
             </repository>
         </repositories>
