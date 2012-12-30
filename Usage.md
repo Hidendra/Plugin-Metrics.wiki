@@ -15,12 +15,12 @@ There are two versions of MCStats / Plugin Metrics to choose from that you can a
             </repository>
         </repositories>
 
-2. Add the version of metrics you want. The artifact **metrics-lite** is for the lite version, **metrics** non-lite
+2. Add the version of metrics you want. The artifact **metrics-lite** is for the lite version, **metrics** non-lite. Replace **MOD** with the mod you are using (bukkit, forge, spout)
 
         <dependencies>
             ...
             <dependency>
-                <groupId>org.mcstats</groupId>
+                <groupId>org.mcstats.MOD</groupId>
                 <artifactId>metrics</artifactId>
                 <version>R6</version>
                 <scope>compile</scope>
