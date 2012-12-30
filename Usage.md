@@ -31,7 +31,7 @@ There are two versions of MCStats / Plugin Metrics to choose from that you can a
 
 #### Manual management (adding the class to your source)
 
-Download one of the classes from the [Bukkit](https://github.com/Hidendra/Plugin-Metrics) folder and place it into your plugin; preferably into your own package, so as to guarantee no conflicts with other plugins.
+Download one of the classes from the [mods](https://github.com/Hidendra/Plugin-Metrics/tree/master/mods) folder and place it into your plugin; preferably into your own package, so as to guarantee no conflicts with other plugins. If you are using Bukkit, choose that folder and then select metrics or metrics-lite. If you are using a different mod then select appropriately.
 
 ### Adding Metrics to your code
 
