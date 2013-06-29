@@ -6,7 +6,7 @@ Custom Graphs are one of the more powerful features of Metrics which allows you 
 
 You can create multiple graphs very easily. The following example is an example of something that would work well as a pie graph. At first it would show up as a line graph however this can be changed in the admin panel.
 
-If only one server submitted data it would show 17/21=81% for Diamond Sword and 4/21=19% for Iron Sword. It simply sums up all the data for all servers. The numeric literals will usually be your own variable unless you use 1 (e.g. to denote a feature is enabled, for example).
+If only one server submitted data it would show 4/21=19% for Diamond Sword and 17/21=81% for Iron Sword. It simply sums up all the data for all servers. The numeric literals will usually be your own variable unless you use 1 (e.g. to denote a feature is enabled, for example).
 
     try {
         Metrics metrics = new Metrics(plugin);
