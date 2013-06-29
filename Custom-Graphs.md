@@ -2,7 +2,7 @@ Custom Graphs are one of the more powerful features of Metrics which allows you 
 
 **NOTE:** As of September 16, 2012 new graphs are hidden by default. If you want to show a graph that is hidden you will need to log into the [[admin portal]] and change it in there.
 
-## Multiple graphs
+***
 
 You can create multiple graphs very easily, for example the following:
 
