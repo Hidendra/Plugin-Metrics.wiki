@@ -20,7 +20,7 @@ There are two versions of MCStats / Plugin Metrics to choose from that you can a
         <dependencies>
             ...
             <dependency>
-                <groupId>org.mcstats.MOD</groupId>
+                <groupId>org.mcstats</groupId>
                 <artifactId>metrics</artifactId>
                 <version>R6</version>
                 <scope>compile</scope>
