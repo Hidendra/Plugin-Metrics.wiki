@@ -7,6 +7,7 @@ There are two versions of MCStats / Plugin Metrics to choose from that you can a
 
 1. Add the repository
 
+    ```xml
         <repositories>
             ...
             <repository>
@@ -14,20 +15,140 @@ There are two versions of MCStats / Plugin Metrics to choose from that you can a
                 <url>http://repo.mcstats.org/content/repositories/public</url>
             </repository>
         </repositories>
+    ```
 
-2. Add the version of metrics you want. The artifact **metrics-lite** is for the lite version, **metrics** non-lite. Replace **MOD** with the mod you are using (bukkit, forge, spout)
+2. Add the version of metrics you want. The artifact **metrics-lite** is for the lite version, **metrics** non-lite. Replace **MOD** with the mod you are using (check the [mods](https://github.com/Hidendra/Plugin-Metrics/tree/master/mods) folder of this repository).
 
+    ```xml
         <dependencies>
             ...
             <dependency>
-                <groupId>org.mcstats</groupId>
+                <groupId>org.mcstats.MOD</groupId>
                 <artifactId>metrics</artifactId>
-                <version>R6</version>
+                <version>R7</version>
                 <scope>compile</scope>
             </dependency>
         </dependencies>
+    ```
 
-3. Ensure you are shading the metrics dependency. If it isn't shaded correctly it will be fairly obvious when you try to test so this should be easy to figure out ;)
+3. Add the shading plugin to the build. Replace **YOUR.PACKAGE** with your own package. If it isn't shaded correctly, it will be fairly obvious when you try to test so this should be easy to figure out ;)
+
+    ```xml
+        <build>
+            ...
+            <plugins>
+                ...
+                <plugin>
+                    <groupId>org.apache.maven.plugins</groupId>
+                    <artifactId>maven-shade-plugin</artifactId>
+                    <version>2.3</version>
+                    <configuration>
+                        <artifactSet>
+                            <includes>
+                                <include>org.mcstats.*:*</include>
+                            </includes>
+                        </artifactSet>
+                        <relocations>
+                            <relocation>
+                                <pattern>org.mcstats</pattern>
+                                <shadedPattern>YOUR.PACKAGE</shadedPattern>
+                            </relocation>
+                        </relocations>
+                    </configuration>
+                    <executions>
+                        <execution>
+                            <phase>package</phase>
+                            <goals>
+                                <goal>shade</goal>
+                            </goals>
+                        </execution>
+                    </executions>
+                </plugin>
+            </plugins>
+        </build>
+    ```
+
+4. If you want to build your project, run the following command in your working directory (where the `pom.xml` is located):
+
+    `mvn package`
+
+##### Example pom.xml
+
+This could be the `pom.xml` of a Bukkit plugin.
+
+```xml
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>me.author</groupId>
+    <artifactId>pluginname</artifactId>
+    <version>0.0.1-SNAPSHOT</version>
+    
+    <repositories>
+        <repository>
+            <id>Plugin Metrics</id>
+            <url>http://repo.mcstats.org/content/repositories/public</url>
+        </repository>
+    </repositories>
+    
+    <dependencies>
+        <dependency>
+            <groupId>org.bukkit</groupId>
+            <artifactId>bukkit</artifactId>
+            <version>LATEST</version>
+            <type>jar</type>
+            <scope>compile</scope>
+        </dependency>
+        <dependency>
+            <groupId>org.mcstats.bukkit</groupId>
+            <artifactId>metrics</artifactId>
+            <version>R7</version>
+            <scope>compile</scope>
+        </dependency>
+    </dependencies>
+    
+    <build>
+        <plugins>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-compiler-plugin</artifactId>
+                <version>2.3.2</version>
+                <configuration>
+                    <source>1.6</source>
+                    <target>1.6</target>
+                </configuration>
+            </plugin>
+            
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-shade-plugin</artifactId>
+                <version>1.5</version>
+                <configuration>
+                    <artifactSet>
+                        <includes>
+                            <include>org.mcstats.*:*</include>
+                        </includes>
+                    </artifactSet>
+                    <relocations>
+                        <relocation>
+                            <pattern>org.mcstats</pattern>
+                            <shadedPattern>me.author.pluginname</shadedPattern>
+                        </relocation>
+                    </relocations>
+                </configuration>
+                <executions>
+                    <execution>
+                        <phase>package</phase>
+                        <goals>
+                            <goal>shade</goal>
+                        </goals>
+                    </execution>
+                </executions>
+            </plugin>
+        </plugins>
+    </build>
+</project>
+```
 
 #### Manual management (adding the class to your source)
 
@@ -37,12 +158,14 @@ Download one of the classes from the [mods](https://github.com/Hidendra/Plugin-M
 
 As for basic usage, submitting data is extremely simple and can be done by adding something similar to the following to your `onEnable()` method. This only needs to be called once:
 
+```java
     try {
         Metrics metrics = new Metrics(this);
         metrics.start();
     } catch (IOException e) {
         // Failed to submit the stats :-(
     }
+```
 
 **Note:** If you chose to use metrics lite, use the class `MetricsLite` in place of `Metrics`
 
