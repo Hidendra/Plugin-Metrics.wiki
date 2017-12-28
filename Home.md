@@ -1,4 +1,4 @@
-Welcome to the metrics.griefcraft.com wiki!
+Welcome to the mcstats.org wiki!
 
 * [[About]] - Why use metrics?
 * [[Usage]] - Implementing metrics into your plugin
